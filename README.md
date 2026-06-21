@@ -1,0 +1,2 @@
+# Bank Account Management System
+The system allows users to create accounts, deposit money, withdraw funds, and check account balances through a menu-driven interface. It ensures secure transaction handling by validating account existence and available balance before processing operations. This project demonstrates the practical use of Java Collections Framework for efficient data storage, retrieval, and management.
